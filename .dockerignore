@@ -1,0 +1,17 @@
+.git
+.github
+.env
+.env.*
+node_modules
+dist
+coverage
+npm-debug.log*
+*.log
+.DS_Store
+.vscode
+.idea
+Dockerfile
+.dockerignore
+docker-compose*.yml
+deploy
+README.md

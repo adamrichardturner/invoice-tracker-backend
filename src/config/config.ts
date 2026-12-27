@@ -9,6 +9,6 @@ dotenv.config({
 
 export const config = {
     jwt: {
-        secret: process.env.JWT_SECRET || "fallback_secret_key_for_development",
+        secret: process.env.JWT_SECRET,
     },
 };

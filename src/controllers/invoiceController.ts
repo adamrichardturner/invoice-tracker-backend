@@ -7,18 +7,10 @@ export const createInvoice = async (req: Request, res: Response) => {
         res.status(201).json(invoice);
     } catch (err) {
         console.error("Error in createInvoice:", err);
-        if (err instanceof Error) {
-            res.status(500).json({
-                error: "Server error",
-                message: err.message,
-                stack: err.stack,
-            });
-        } else {
-            res.status(500).json({
-                error: "Server error",
-                message: "An unknown error occurred",
-            });
-        }
+        res.status(500).json({
+            error: "Server error",
+            message: "Failed to create invoice",
+        });
     }
 };
 
@@ -108,8 +100,7 @@ export const getInvoiceById = async (req: Request, res: Response) => {
             } else {
                 res.status(500).json({
                     error: "Server error",
-                    message: err.message,
-                    stack: err.stack,
+                    message: "Failed to load invoice",
                 });
             }
         } else {
